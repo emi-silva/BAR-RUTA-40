@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  --cuero: #3d2010;
+  --quemado: #8b4513;
+  --oxidado: #a0522d;
+  --oro: #d4a017;
+  --oscuro: #0d0d0d;
+  --oscuro2: #1a1a1a;
+  --acero: #6b7b8d;
+  --humo: #e8e0d4;
+  --texto: #b0a89e;
+  --texto-claro: #f0eae0;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--oscuro);
+  color: var(--humo);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--oro);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #e6b422;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: rgba(212, 160, 23, 0.3);
+  color: var(--humo);
+}
